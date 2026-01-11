@@ -1,0 +1,19 @@
+# ======================
+# FRONTEND (React / Vite)
+# ======================
+frontend/node_modules
+frontend/dist
+frontend/.env
+
+# ======================
+# BACKEND (Node / API)
+# ======================
+backend/node_modules
+backend/.env
+
+# ======================
+# GERAL
+# ======================
+.DS_Store
+.vscode
+npm-debug.log
